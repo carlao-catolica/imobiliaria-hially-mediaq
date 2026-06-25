@@ -1,0 +1,89 @@
+.detalhes-container {
+        margin-top: 40px;
+        margin-bottom: 50px;
+      }
+      .carousel-item {
+        height: 400px;
+        background-color: #f0f0f0;
+      }
+      .carousel-item img {
+        object-fit: cover;
+        height: 100%;
+      }
+      .preco-destaque {
+        font-size: 2.5em;
+        color: #0F2F67;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      .info-box {
+        background-color: #f8f9fa;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+      }
+      .info-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid #dee2e6;
+      }
+      .info-item:last-child {
+        border-bottom: none;
+      }
+      .info-label {
+        font-weight: bold;
+        color: #0F2F67;
+      }
+      .btn-voltar {
+        margin-bottom: 20px;
+      }
+      .contact-sidebar {
+        position: relative;
+        top: 0;
+        height: 400px;
+      }
+
+      .detail-row {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .detail-main, .detail-side {
+        width: 100%;
+      }
+      @media (min-width: 992px) {
+        .detail-row {
+          flex-direction: row;
+          align-items: flex-start;
+        }
+        .detail-main {
+          width: 66.6666%;
+        }
+        .detail-side {
+          width: 33.3333%;
+        }
+      }
+
+      /* Scoped overrides para substituir a responsividade do Bootstrap
+         apenas nas páginas de detalhes (evita afetar outras páginas)
+      */
+      .detalhes-container .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .detalhes-container .detail-col {
+        flex: 0 0 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+      }
+      @media (min-width: 768px) {
+        .detalhes-container .detail-col {
+          flex: 0 0 50%;
+          max-width: 50%;
+        }
+      }
+
+      /* Pequenas adaptações para info-box dentro das colunas */
+      .detalhes-container .info-box { width: 100%; }
